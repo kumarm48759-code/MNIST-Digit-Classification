@@ -46,7 +46,7 @@ The sequential model consists of the following layers:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/mnist-digit-classification.git
+   git clone https://github.com/kumarm48759-code/mnist-digit-classification.git
    cd mnist-digit-classification
 Install required dependencies:
 pip install tensorflow matplotlib scikit-learn numpy
